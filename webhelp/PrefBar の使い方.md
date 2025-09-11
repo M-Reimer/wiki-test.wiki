@@ -146,7 +146,7 @@
  </p>
 
  <dl>
-  <dt><a name="editresize" href="buttons.xhtml#resize">画面の大きさ</a></dt>
+  <dt><a name="editresize" href="ボタンの一覧#resize">画面の大きさ</a></dt>
   <dd>
    <p>
     画面の解像度を追加したい場合は次の形式で入力してください:
@@ -159,7 +159,7 @@
    </p>
   </dd>
 
-  <dt><a name="edituseragent" href="buttons.xhtml#useragent">ユーザーエージェント</a></dt>
+  <dt><a name="edituseragent" href="ボタンの一覧#useragent">ユーザーエージェント</a></dt>
   <dd>
    次のふたつの方法でユーザーエージェントを追加できます:
    <dl>
@@ -187,7 +187,7 @@
    </dl>
   </dd>
 
-  <dt><a name="editproxylist" href="buttons.xhtml#proxylist">プロキシを選択</a></dt>
+  <dt><a name="editproxylist" href="ボタンの一覧#proxylist">プロキシを選択</a></dt>
   <dd>
    <p>
     [プロキシを選択] ボタンは、あなたが使用するプロキシサーバーを設定しないと使用することができません。次の形式で設定してください:
@@ -206,7 +206,7 @@
    </p>
   </dd>
 
-  <dt><a name="editlanglist" href="buttons.xhtml#langlist">言語識別子</a></dt>
+  <dt><a name="editlanglist" href="ボタンの一覧#langlist">言語識別子</a></dt>
   <dd>
    <p>
     言語識別子を自由に追加したり削除できます。

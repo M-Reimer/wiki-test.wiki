@@ -146,7 +146,7 @@
  </p>
 
  <dl>
-  <dt><a name="editresize" href="buttons.xhtml#resize">Resize</a></dt>
+  <dt><a name="editresize" href="Button-Liste#resize">Resize</a></dt>
   <dd>
    <p>
     Hier können Sie Ihre eigenen Bildschirmauflösungen mit dem Bearbeiten-Button eintragen. Das Format ist:
@@ -159,7 +159,7 @@
    </p>
   </dd>
 
-  <dt><a name="edituseragent" href="buttons.xhtml#useragent">User Agent</a></dt>
+  <dt><a name="edituseragent" href="Button-Liste#useragent">User Agent</a></dt>
   <dd>
    Sie können hier problemlos eigene User Agents einfügen. Seit PrefBar 3.3 gibt es zwei Wege, um dies zu tun:
    <dl>
@@ -187,7 +187,7 @@
    </dl>
   </dd>
 
-  <dt><a name="editproxylist" href="buttons.xhtml#proxylist">Proxyserver-Liste</a></dt>
+  <dt><a name="editproxylist" href="Button-Liste#proxylist">Proxyserver-Liste</a></dt>
   <dd>
    <p>
     Eine Proxy Server Liste würde Ihnen nicht helfen, wenn es Ihnen nicht erlaubt wäre, Ihre Proxies hier einzutragen ;-) Sie können problemlos eigene Proxies nach folgender Syntax eintragen:
@@ -206,7 +206,7 @@
    </p>
   </dd>
 
-  <dt><a name="editlanglist" href="buttons.xhtml#langlist">Sprach-Liste</a></dt>
+  <dt><a name="editlanglist" href="Button-Liste#langlist">Sprach-Liste</a></dt>
   <dd>
    <p>
     Sie können hier ihre nach Ihren Wünschen Sprachkennungen hinzufügen, löschen oder verschieben.

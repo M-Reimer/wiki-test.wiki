@@ -146,7 +146,7 @@
  </p>
 
  <dl>
-  <dt><a name="editresize" href="buttons.xhtml#resize">Resize</a></dt>
+  <dt><a name="editresize" href="Button-List#resize">Resize</a></dt>
   <dd>
    <p>
     Here you may add your own screen resolutions using the edit button. The format is:
@@ -159,7 +159,7 @@
    </p>
   </dd>
 
-  <dt><a name="edituseragent" href="buttons.xhtml#useragent">User Agent</a></dt>
+  <dt><a name="edituseragent" href="Button-List#useragent">User Agent</a></dt>
   <dd>
    Feel free to add own user agents here. Starting with PrefBar 3.3 there are two ways to do this:
    <dl>
@@ -187,7 +187,7 @@
    </dl>
   </dd>
 
-  <dt><a name="editproxylist" href="buttons.xhtml#proxylist">Proxy Serverlist</a></dt>
+  <dt><a name="editproxylist" href="Button-List#proxylist">Proxy Serverlist</a></dt>
   <dd>
    <p>
     A proxy server list won't help you if you wouldn't be allowed to enter your proxies here ;-) Feel free to add some in the following syntax:
@@ -206,7 +206,7 @@
    </p>
   </dd>
 
-  <dt><a name="editlanglist" href="buttons.xhtml#langlist">Language list</a></dt>
+  <dt><a name="editlanglist" href="Button-List#langlist">Language list</a></dt>
   <dd>
    <p>
     Feel free to add, delete or move language identifiers, here.
