@@ -7,12 +7,12 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Introduction</a>
- <a href="use.html">Using the PrefBar</a>
- <a href="newstuff.html">What's New?</a>
- <a href="buttons.html">Button List</a>
- <a href="faq.html">PrefBar FAQ</a>
- <a href="credits.html">Credits</a>
+ <a href="Introduction">Introduction</a>
+ <a href="Using-the-PrefBar">Using the PrefBar</a>
+ <a href="What-Is-New">What's New?</a>
+ <a href="Button-List">Button List</a>
+ <a href="PrefBar-FAQ">PrefBar FAQ</a>
+ <a href="Credits">Credits</a>
  <span>Help/Feedback</span>
 </div>
 
@@ -32,7 +32,7 @@
 
  <h2 id="checkfaq">Check the FAQ</h2>
  <p>
-  If you have a question, be sure to check the <a href="faq.html">PrefBar FAQ</a> before sending me email to make sure your question isn't listed there. Right now there actually aren't a whole lot of questions in the FAQ, but I hope to fill it up with real user questions as I get asked them.
+  If you have a question, be sure to check the <a href="PrefBar-FAQ">PrefBar FAQ</a> before sending me email to make sure your question isn't listed there. Right now there actually aren't a whole lot of questions in the FAQ, but I hope to fill it up with real user questions as I get asked them.
  </p>
 
  <h2 id="bugzilla">Bugzilla</h2>

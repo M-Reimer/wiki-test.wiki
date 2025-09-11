@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Introduction</a>
- <a href="use.html">Using the PrefBar</a>
- <a href="newstuff.html">What's New?</a>
- <a href="buttons.html">Button List</a>
+ <a href="Introduction">Introduction</a>
+ <a href="Using-the-PrefBar">Using the PrefBar</a>
+ <a href="What-Is-New">What's New?</a>
+ <a href="Button-List">Button List</a>
  <span>PrefBar FAQ</span>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Help/Feedback</a>
+ <a href="Credits">Credits</a>
+ <a href="Help,-Feedback">Help/Feedback</a>
 </div>
 
 <div id="content">
@@ -91,12 +91,12 @@
 
  <h2 id="foundabug">I discovered a bug! What should I do?</h2>
  <p>
-  First check this FAQ to make sure I don't already know about the issue. If you don't see anything related to your bug, <a href="feedback.html#myaddress">send me an email</a> about it and I'll see what I can do. Be sure to include the exact version of the PrefBar you are using, as well as what operating system and mozilla build you see it with.
+  First check this FAQ to make sure I don't already know about the issue. If you don't see anything related to your bug, <a href="Help,-Feedback#myaddress">send me an email</a> about it and I'll see what I can do. Be sure to include the exact version of the PrefBar you are using, as well as what operating system and mozilla build you see it with.
  </p>
 
  <h2 id="notlisted">My question isn't listed here. Now what?</h2>
  <p>
-  If you've checked here and don't see your question, go ahead and <a href="feedback.html#myaddress">send me an email</a> about it. I'll try my best to get back to you as soon as possible, although it might take a while depending on how many other emails I get that day.
+  If you've checked here and don't see your question, go ahead and <a href="Help,-Feedback#myaddress">send me an email</a> about it. I'll try my best to get back to you as soon as possible, although it might take a while depending on how many other emails I get that day.
  </p>
 
 </div>

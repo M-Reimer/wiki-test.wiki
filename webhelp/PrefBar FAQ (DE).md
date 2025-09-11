@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Einführung</a>
- <a href="use.html">PrefBar benutzen</a>
- <a href="newstuff.html">Was ist neu?</a>
- <a href="buttons.html">Button Liste</a>
+ <a href="Einführung">Einführung</a>
+ <a href="PrefBar-benutzen">PrefBar benutzen</a>
+ <a href="Was-ist-neu">Was ist neu?</a>
+ <a href="Button-Liste">Button Liste</a>
  <span>PrefBar FAQ</span>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Hilfe/Feedback</a>
+ <a href="Credits-(DE)">Credits</a>
+ <a href="Hilfe,-Feedback">Hilfe/Feedback</a>
 </div>
 
 <div id="content">
@@ -91,12 +91,12 @@
 
  <h2 id="foundabug">Ich habe einen Bug gefunden! Was sollte ich tun?</h2>
  <p>
-  Lesen Sie zuerst diese FAQ um sicherzustellen, dass ich nicht bereits von dem Bug weiß. Wenn Sie ihren Bug nirgends finden können, dann <a href="feedback.html#myaddress">senden Sie mir eine E-Mail</a> mit der Problembeschreibung und ich werde sehen was ich tun kann. Stellen Sie sicher, dass Sie die exakte Version der PrefBar, die Sie nutzen, das Betriebssystem und die Mozilla-Version mit angeben.
+  Lesen Sie zuerst diese FAQ um sicherzustellen, dass ich nicht bereits von dem Bug weiß. Wenn Sie ihren Bug nirgends finden können, dann <a href="Hilfe,-Feedback#myaddress">senden Sie mir eine E-Mail</a> mit der Problembeschreibung und ich werde sehen was ich tun kann. Stellen Sie sicher, dass Sie die exakte Version der PrefBar, die Sie nutzen, das Betriebssystem und die Mozilla-Version mit angeben.
  </p>
 
  <h2 id="notlisted">Meine Frage ist nicht hier gelistet. Was jetzt?</h2>
  <p>
-  Wenn Sie hier gelesen haben und ihre Frage nicht finden, dann <a href="feedback.html#myaddress">senden Sie mir eine E-Mail</a> mit ihrer Frage. Ich werde mein Bestes versuchen so bald wie möglich wieder mit Ihnen in Kontakt zu treten. Es kann jedoch einige Zeit dauern, abhängig von der Anzahl der E-Mails, die ich pro Tag erhalte.
+  Wenn Sie hier gelesen haben und ihre Frage nicht finden, dann <a href="Hilfe,-Feedback#myaddress">senden Sie mir eine E-Mail</a> mit ihrer Frage. Ich werde mein Bestes versuchen so bald wie möglich wieder mit Ihnen in Kontakt zu treten. Es kann jedoch einige Zeit dauern, abhängig von der Anzahl der E-Mails, die ich pro Tag erhalte.
  </p>
 
 </div>

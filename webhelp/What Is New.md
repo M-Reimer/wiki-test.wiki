@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Introduction</a>
- <a href="use.html">Using the PrefBar</a>
+ <a href="Introduction">Introduction</a>
+ <a href="Using-the-PrefBar">Using the PrefBar</a>
  <span>What's New?</span>
- <a href="buttons.html">Button List</a>
- <a href="faq.html">PrefBar FAQ</a>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Help/Feedback</a>
+ <a href="Button-List">Button List</a>
+ <a href="PrefBar-FAQ">PrefBar FAQ</a>
+ <a href="Credits">Credits</a>
+ <a href="Help,-Feedback">Help/Feedback</a>
 </div>
 
 <div id="content">
@@ -107,7 +107,7 @@
 
  <h2 id="v6.4">Changelog 6.4</h2>
  <ul>
-  <li>In <a href="use.html#editresize">resize menulist</a>, it is now possible to omit one of the values to, for example, only set the width of the window. (dickvl from mozillaZine forum)</li>
+  <li>In <a href="Using-the-PrefBar#editresize">resize menulist</a>, it is now possible to omit one of the values to, for example, only set the width of the window. (dickvl from mozillaZine forum)</li>
   <li>Many improvements for the new Firefox 29 (Australis) interface (Manuel Reimer)</li>
  </ul>
 
@@ -135,7 +135,7 @@
  <h2 id="v6.2">Changelog 6.2</h2>
  <ul>
   <li>The PrefBar context menu now contains an "Edit button" entry, which allows to edit buttons without going over "Customize PrefBar". (Manuel Reimer, inspired by the <a href="https://addons.mozilla.org/de/seamonkey/addon/prefbar/reviews/342799/">AMO review from "herbalist"</a>)</li>
-  <li>The <a href="buttons.html#proxylist">Proxy Serverlist</a> now supports IPv6 addresses, if they are enclosed in square brackets. (Manuel Reimer, suggested by "Tom" on the support newsgroup)</li>
+  <li>The <a href="Button-List#proxylist">Proxy Serverlist</a> now supports IPv6 addresses, if they are enclosed in square brackets. (Manuel Reimer, suggested by "Tom" on the support newsgroup)</li>
   <li>The Button editor now contains an "Apply" button to save changes without leaving the dialog. (Manuel Reimer)</li>
   <li>It is now possible to jump to source view from error console, if your button caused an exception. (Manuel Reimer)</li>
   <li>You no longer have to set an ID for "spacer" or "separator" items. If you click on "New" -&gt; "Spacer"/"Separator", then the item is created immediately using an anonymous unique ID. (Manuel Reimer)</li>
@@ -154,7 +154,7 @@
   <li>Updated user agent strings to contain some "newer ones". This only affects new installations, as the user agent list is excluded from update! (Manuel Reimer)</li>
   <li>Dropped the "execute demo" buttons. They will be replaced with a "Create buttons that run external programs" tutorial on the PrefBar homepage, at some time (Manuel Reimer)</li>
   <li>Modified help system to use "DTD" files and entities for translation (Manuel Reimer)</li>
-  <li>Removed separate cache buttons for "memory cache" and "disk cache". Most users aren't interested in how cache is handled in backend. They just want to enable, disable or clear the browser cache. As there was no generic "Cache" checkbox, to "just enable/disable cache", <a href="buttons.html#cacheenabled">I created one</a>. (Manuel Reimer)</li>
+  <li>Removed separate cache buttons for "memory cache" and "disk cache". Most users aren't interested in how cache is handled in backend. They just want to enable, disable or clear the browser cache. As there was no generic "Cache" checkbox, to "just enable/disable cache", <a href="Button-List#cacheenabled">I created one</a>. (Manuel Reimer)</li>
   <li>Fixed Bug 23412 "Drag&amp;Drop of button onto itself moves it to the top of the list" (Manuel Reimer)</li>
   <li>Fixed bug that caused button translations, defined in locale, to not always take affect (Manuel Reimer)</li>
  </ul>
@@ -269,7 +269,7 @@
 
  <h2 id="v4.2">Changelog 4.2</h2>
  <ul>
-  <li>Added possibility to add SOCKS proxies to Proxylist. More info <a href="use.html#editproxylist">here</a>(Manuel Reimer)</li>
+  <li>Added possibility to add SOCKS proxies to Proxylist. More info <a href="Using-the-PrefBar#editproxylist">here</a>(Manuel Reimer)</li>
   <li>Fixed Bug 20872 "Prefbar 4.1.1 messes up minimum window width" (Manuel Reimer)</li>
   <li>Dropped all references to "window" object from PrefBar's global stuff and created Component to do the load, so "hiddenDOMWindow" hack is not longer needed on most platforms (Manuel Reimer)</li>
   <li>Experimental Firefox 3.5 support (hope this didn't break something else...) (Manuel Reimer)</li>
@@ -344,9 +344,9 @@
   <li> Fixed Bug 12068 "Update of the available useragent strings" (Manuel Reimer)</li>
   <li>New Buttons:
    <ul>
-    <li><a href="buttons.html#tabjavascript">Javascript (Tab)</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#tabimages">Images (Tab)</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#tabplugins">Plugins (Tab)</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#tabjavascript">Javascript (Tab)</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#tabimages">Images (Tab)</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#tabplugins">Plugins (Tab)</a> (Manuel Reimer)</li>
    </ul>
   </li>
  </ul>
@@ -387,8 +387,8 @@
   <li> Fixed Bug 10495 "About Prefbar entry inside extension manager broken" (Manuel Reimer) </li>
   <li>New Buttons:
    <ul>
-    <li><a href="buttons.html#langlist">Language list</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#restoretab">Restore Tab</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#langlist">Language list</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#restoretab">Restore Tab</a> (Manuel Reimer)</li>
    </ul>
   </li>
  </ul>
@@ -453,12 +453,12 @@
   <li>Reset-Button in Preferences Dialog (Manuel Reimer)</li>
   <li>New Buttons:
    <ul>
-    <li><a href="buttons.html#resize">Resize Menulist</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#clearcookies">Clear Cookies</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#savepage">Save Page</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#resize">Resize Menulist</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#clearcookies">Clear Cookies</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#savepage">Save Page</a> (Manuel Reimer)</li>
    </ul>
   </li>
-  <li>The Buttons "Size 640x480", "Size 800x600" and "Size 1024x768" were removed and have been replaced with the <a href="buttons.html#resize">Resize Menulist</a> (Manuel Reimer)</li>
+  <li>The Buttons "Size 640x480", "Size 800x600" and "Size 1024x768" were removed and have been replaced with the <a href="Button-List#resize">Resize Menulist</a> (Manuel Reimer)</li>
  </ul>
 
  <h2 id="v2.3.1">Changelog 2.3.1</h2>
@@ -493,10 +493,10 @@
   <li>The "Pipelining" checkbox now sets pipelining for proxy and direct connections (Manuel Reimer)</li>
   <li>New Buttons:
    <ul>
-    <li><a href="buttons.html#proxylist">Proxylist</a> (Vladislav Duma)</li>
-    <li><a href="buttons.html#flash">Flash</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#execute">executedemo1 and executedemo2</a> (Manuel Reimer)</li>
-    <li><a href="buttons.html#animation">Animation</a> (Jerome Vogel)</li>
+    <li><a href="Button-List#proxylist">Proxylist</a> (Vladislav Duma)</li>
+    <li><a href="Button-List#flash">Flash</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#execute">executedemo1 and executedemo2</a> (Manuel Reimer)</li>
+    <li><a href="Button-List#animation">Animation</a> (Jerome Vogel)</li>
    </ul>
   </li>
   <li>The XUL Cache and Debug XUL Boxes checkboxes have been removed, because using either was a bad idea</li>
@@ -507,7 +507,7 @@
   <li>2.2.2: Fixed a bug in the referrer check code and a typo in the documentation.</li>
   <li>Phoenix Support! The PrefBar now works in Phoenix release 0.5! Sorry it took me so long to get this in.</li>
   <li>Flash killing! There is now a button to kill all flash embeds in the current page.</li>
-  <li>New buttons. The following buttons have been added: <a href="#systemcolors">System Colors</a>, <a href="#cookiewarning">Cookie Warning</a>, <a href="#sendreferrer">Send Referrer</a>, <a href="#clearall">Clear All</a>, <a href="#size640x480">Resize 640x480</a>, <a href="#size800x600">Resize 640x480</a>, <a href="#size1024x768">Resize 1024x768</a>, <a href="#newtab">New Tab</a>, <a href="#killflash">Kill Flash</a>, <a href="#fontdown">Font -</a>, <a href="#fontup">Font +</a>. See the <a href="buttons.html">button list</a> for more information</li>
+  <li>New buttons. The following buttons have been added: <a href="#systemcolors">System Colors</a>, <a href="#cookiewarning">Cookie Warning</a>, <a href="#sendreferrer">Send Referrer</a>, <a href="#clearall">Clear All</a>, <a href="#size640x480">Resize 640x480</a>, <a href="#size800x600">Resize 640x480</a>, <a href="#size1024x768">Resize 1024x768</a>, <a href="#newtab">New Tab</a>, <a href="#killflash">Kill Flash</a>, <a href="#fontdown">Font -</a>, <a href="#fontup">Font +</a>. See the <a href="Button-List">button list</a> for more information</li>
   <li>Localization Support. All the text strings have been moved to .dtd files in order to make the prefbar localizable. I have already had three people volunteer to do the translations.</li>
  </ul>
 
@@ -522,7 +522,7 @@
 
  <h2 id="v2.0">Changelog 2.0</h2>
  <ul>
-  <li>New Toolbar Buttons. There are a whole bunch of new toolbar buttons in the prefbar2 that weren't avaiable in previous versions. This includes the new user agent menulist, navigation buttons, developer buttons, and several new pref checks. See the <a href="buttons.html">Button List</a> for more information. (Aaron Anderson)</li>
+  <li>New Toolbar Buttons. There are a whole bunch of new toolbar buttons in the prefbar2 that weren't avaiable in previous versions. This includes the new user agent menulist, navigation buttons, developer buttons, and several new pref checks. See the <a href="Button-List">Button List</a> for more information. (Aaron Anderson)</li>
   <li>Customizable Toolbar. The toolbar is now completely customizable, with not only the ability to show only the buttons that you want, but the ability to display the buttons in any order you want, and even edit existing buttons or add new ones. Click the customize button on your toolbar to access the PrefBar customization panel, or find it in the "Advanced" catagory of the main preferences window. (Aaron Andersen)</li>
   <li>Shortcut Key. You can now quickly show or hide the Preferences Toolbar whenever you need to by pressing the F8 key. I was told that mac users would flame me for stealing one of their F keys, so I hope that doesn't happen. (Aaron Anderson)</li>
   <li>Documentation. I actually took the time to write a full featured documentation set for the PrefBar this time around (part of which you are currently viewing.) This should make it a lot easier to use the PrefBar than previous versions, in which users pretty much had to figure everything out on their own. (Aaron Anderson)</li>

@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Einführung</a>
- <a href="use.html">PrefBar benutzen</a>
- <a href="newstuff.html">Was ist neu?</a>
- <a href="buttons.html">Button Liste</a>
- <a href="faq.html">PrefBar FAQ</a>
+ <a href="Einführung">Einführung</a>
+ <a href="PrefBar-benutzen">PrefBar benutzen</a>
+ <a href="Was-ist-neu">Was ist neu?</a>
+ <a href="Button-Liste">Button Liste</a>
+ <a href="PrefBar-FAQ-(DE)">PrefBar FAQ</a>
  <span>Credits</span>
- <a href="feedback.html">Hilfe/Feedback</a>
+ <a href="Hilfe,-Feedback">Hilfe/Feedback</a>
 </div>
 
 <div id="content">
@@ -23,7 +23,7 @@
 
  <h2>Lizenz</h2>
  <p>
-  Die PrefBar ist unter der MPL/GPL/LGPL tri-license lizenziert. (Sehen Sie in eine beliebige Quellcode-Datei für Details). Sie können sie frei in jeder Form, die mit der Lizenz kompatibel ist, nutzen. Wenn Sie planen das Programm oder Teile des Quellcodes irgendwo anders zu nutzen, wäre ich dankbar, wenn Sie mich dies <a href="feedback.html#myaddress">wissen lassen</a>.
+  Die PrefBar ist unter der MPL/GPL/LGPL tri-license lizenziert. (Sehen Sie in eine beliebige Quellcode-Datei für Details). Sie können sie frei in jeder Form, die mit der Lizenz kompatibel ist, nutzen. Wenn Sie planen das Programm oder Teile des Quellcodes irgendwo anders zu nutzen, wäre ich dankbar, wenn Sie mich dies <a href="Hilfe,-Feedback#myaddress">wissen lassen</a>.
  </p>
 
  <hr/>

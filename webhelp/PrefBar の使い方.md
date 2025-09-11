@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">はじめに</a>
+ <a href="はじめに">はじめに</a>
  <span>PrefBar の使い方</span>
- <a href="newstuff.html">最新情報</a>
- <a href="buttons.html">ボタンの一覧</a>
- <a href="faq.html">PrefBar の質問と答え</a>
- <a href="credits.html">クレジット</a>
- <a href="feedback.html">ヘルプとフィードバッグ</a>
+ <a href="最新情報">最新情報</a>
+ <a href="ボタンの一覧">ボタンの一覧</a>
+ <a href="PrefBar-の質問と答え">PrefBar の質問と答え</a>
+ <a href="クレジット">クレジット</a>
+ <a href="ヘルプとフィードバッグ">ヘルプとフィードバッグ</a>
 </div>
 
 <div id="content">

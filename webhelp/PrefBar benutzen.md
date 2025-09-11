@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Einführung</a>
+ <a href="Einführung">Einführung</a>
  <span>PrefBar benutzen</span>
- <a href="newstuff.html">Was ist neu?</a>
- <a href="buttons.html">Button Liste</a>
- <a href="faq.html">PrefBar FAQ</a>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Hilfe/Feedback</a>
+ <a href="Was-ist-neu">Was ist neu?</a>
+ <a href="Button-Liste">Button Liste</a>
+ <a href="PrefBar-FAQ-(DE)">PrefBar FAQ</a>
+ <a href="Credits-(DE)">Credits</a>
+ <a href="Hilfe,-Feedback">Hilfe/Feedback</a>
 </div>
 
 <div id="content">

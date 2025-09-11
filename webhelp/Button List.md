@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Introduction</a>
- <a href="use.html">Using the PrefBar</a>
- <a href="newstuff.html">What's New?</a>
+ <a href="Introduction">Introduction</a>
+ <a href="Using-the-PrefBar">Using the PrefBar</a>
+ <a href="What-Is-New">What's New?</a>
  <span>Button List</span>
- <a href="faq.html">PrefBar FAQ</a>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Help/Feedback</a>
+ <a href="PrefBar-FAQ">PrefBar FAQ</a>
+ <a href="Credits">Credits</a>
+ <a href="Help,-Feedback">Help/Feedback</a>
 </div>
 
 <div id="content">
@@ -74,7 +74,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Although this button doesn't look as nice as the real home button (it doesn't have the icon, at least not yet) clicking it will bring you to your homepage just as fast.
@@ -84,7 +84,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A separator, designed to go to the right of the home button. You can (of course) move this to where ever place on the toolbar you want.
@@ -96,7 +96,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This toggles javascript for the selected tab.
@@ -106,7 +106,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This toggles images for the selected tab.
@@ -116,7 +116,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This toggles plugins for the selected tab.
@@ -128,7 +128,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This toggles the &quot;Allow documents to use other fonts&quot; preferences. When you encounter a webpage with really horrible font settings, turn this off to have the page rendered with normal fonts instead.
@@ -138,7 +138,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Perhaps the most useful checkbox of them all, this turns off author specified colors, rendering everything with your defaults instead. Just because some moron thinks that yellow text on a red background looks good doesn't mean you should have to read it like that. From now on, you don't.
@@ -148,7 +148,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Toggles between the colors chosen in the prefs dialog and your system colors. Only useful when the Colors pref is turned off.
@@ -158,7 +158,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This switches the image loading pref from &quot;Accept all images&quot; when enabled, to &quot;Don't load any images&quot; when disabled. You have to either set this before loading a page or reload the page after changing the pref. (I have no idea why this one doesn't work automatically like the fonts and colors prefs; it's probably a bug, but I don't know the number.)
@@ -168,7 +168,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This switches controls whether animated images are allowed. It does not affect other kinds of animation such as Javascript or Flash. You have to either set this before loading a page or reload the page after changing the pref.
@@ -178,7 +178,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Enables or disables JavaScript. This can be very useful at times. Note that--like all preferences--this is global, so turning it off in one browser window or tab will disable JavaScript for the entire product.
@@ -188,33 +188,33 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Enables or disables Java. Personally, I like to leave java off most of the time, and only turn it on when I encounter a java applet that I really need. That way I don't have to deal with java based advertisements, or wait for java to load before viewing a page containing one.
  </p>
  <p>
-  <b>Note: Starting with Firefox 23 it is possible to change the behaviour of plugin toggles via the <a href="use.html#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> preference.</b>
+  <b>Note: Starting with Firefox 23 it is possible to change the behaviour of plugin toggles via the <a href="Using-the-PrefBar#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> preference.</b>
  </p>
 
  <h2 id="Flash">Flash</h2>
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This is a checkbox to completely deactivate flash if it isn't needed.
  </p>
  <p>
-  <b>Note: Starting with Firefox 23 it is possible to change the behaviour of plugin toggles via the <a href="use.html#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> preference.</b>
+  <b>Note: Starting with Firefox 23 it is possible to change the behaviour of plugin toggles via the <a href="Using-the-PrefBar#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> preference.</b>
  </p>
 
  <h2 id="popups">Popups</h2>
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Toggles the &quot;Open unrequested windows&quot; pref. I have heard that there are still some popups that can get through this, but I don't know any details.
@@ -224,7 +224,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This switches the proxy settings between &quot;No Proxies&quot; (disabled) and the last setting, you had set, before unchecking the box (enabled).
@@ -234,7 +234,7 @@
  <div class="buttonstats">
   Type: Menulist<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This allows you to chose which type of proxy you currently need. You need to have the info setup in the preferences dialog for whatever type(s) of proxies you plan to use.
@@ -249,7 +249,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This toggles the cookie preferences from &quot;Enable all cookies&quot; (enabled) to &quot;Disable cookies&quot; (disabled).
@@ -259,7 +259,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   When turned on, mozilla will put up a warning dialog before any site it allowed to store a cookie or modify a cookie.
@@ -269,7 +269,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Enables or disables http pipelining. This is supposed to speed up page loads over dialup, but not all servers support it.
@@ -279,7 +279,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This toggles the browser cache on and off.
@@ -289,7 +289,7 @@
  <div class="buttonstats">
   Type: Checkbox<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   When disabled, mozilla will not send referrer url information with page requests.
@@ -299,7 +299,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -311,7 +311,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This clears mozilla's browser cache.
@@ -321,7 +321,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Clears mozilla's global browser history.
@@ -331,7 +331,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Clears the history of urls you typed into the location bar.<br/>
@@ -342,7 +342,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Clears all Cookies.
@@ -352,7 +352,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Clears the History, the Location Bar, Disk Cache, and Memory Cache.
@@ -362,7 +362,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -374,7 +374,7 @@
  <div class="buttonstats">
   Type: Extlist<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#editresize" style="color:green">YES</a>
+  Customizable: <a href="Using-the-PrefBar#editresize" style="color:green">YES</a>
  </div>
  <p>
   Resizes the browser window to the resolution you select in the menulist.
@@ -385,7 +385,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -397,7 +397,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Opens a new browser tab. I don't really know how useful this would be, but somebody wanted it so I put it in.
@@ -407,7 +407,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -420,7 +420,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This button will restore the last closed tab.
@@ -431,7 +431,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Click this button, to remove all flash embeds in the current page.
@@ -441,7 +441,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -453,7 +453,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Decrease the font size.
@@ -463,7 +463,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Increase the font size.
@@ -473,7 +473,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -485,7 +485,7 @@
  <div class="buttonstats">
   Type: Menulist<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#edituseragent" style="color:green">YES</a>
+  Customizable: <a href="Using-the-PrefBar#edituseragent" style="color:green">YES</a>
  </div>
  <p>
   This allows you to quickly change mozilla's user agent string, which is useful when viewing sites that attempt to block non-IE browsers. This works for all server side and some client side detectors. The entry &quot;Real UA&quot; represents the correct value for whatever mozilla build you are using
@@ -498,7 +498,7 @@
  <div class="buttonstats">
   Type: Spacer<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This widget doesn't display anything, but expands as big as it can, taking up all the extra space available and forcing everything to its right to the far right edge of the toolbar.
@@ -510,7 +510,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -520,7 +520,7 @@
  <div class="buttonstats">
   Type: Link<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A link to the index page of this help system.
@@ -530,7 +530,7 @@
  <div class="buttonstats">
   Type: Link<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A link to the <i>What's New?</i> page in this help system.
@@ -542,7 +542,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -552,7 +552,7 @@
  <div class="buttonstats">
   Type: Link<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A link to the homepage of the PrefBar project.
@@ -562,7 +562,7 @@
  <div class="buttonstats">
   Type: Link<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A link to mozilla.org, homepage of the mozilla project.
@@ -572,7 +572,7 @@
  <div class="buttonstats">
   Type: Link<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A link to MozillaZine.org, gathering place for mozila developers and users.
@@ -584,7 +584,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -594,7 +594,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Visible<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   This will quickly take you to the PrefBar customization dialog.
@@ -606,7 +606,7 @@
  <div class="buttonstats">
   Type: Separator<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   Another separator.
@@ -616,7 +616,7 @@
  <div class="buttonstats">
   Type: Button<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#noeditbuttons" style="color:red">NO</a>
+  Customizable: <a href="Using-the-PrefBar#noeditbuttons" style="color:red">NO</a>
  </div>
  <p>
   A button to hide the PrefBar toolbar. Does the same thing as pressing F8.
@@ -626,7 +626,7 @@
  <div class="buttonstats">
   Type: Menulist<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#editproxylist" style="color:green">YES</a>
+  Customizable: <a href="Using-the-PrefBar#editproxylist" style="color:green">YES</a>
  </div>
  <p>
   A list, where you can add some proxies, you need, with the needed ports. This makes it easy to switch between the proxies.
@@ -636,7 +636,7 @@
  <div class="buttonstats">
   Type: Extlist<br/>
   Default Status: Hidden<br/>
-  Customizable: <a href="use.html#editlanglist" style="color:green">YES</a>
+  Customizable: <a href="Using-the-PrefBar#editlanglist" style="color:green">YES</a>
  </div>
  <p>
   Enables to switch the language identifier, sent to webservers. The entry &quot;Default&quot; resets the setting of this preference back to the default setting, the author of your Firefox/SeaMonkey language pack defined for your locale.
@@ -645,7 +645,7 @@
  <hr/>
  <br/>
 
- That should be all of them. If you notice any errors in this file, be sure to <a href="feedback.html">let me know</a>.
+ That should be all of them. If you notice any errors in this file, be sure to <a href="Help,-Feedback">let me know</a>.
 
 </div>
 

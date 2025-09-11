@@ -7,13 +7,13 @@
 </div>
 
 <div id="buttons">
- <a href="index.html">Einführung</a>
- <a href="use.html">PrefBar benutzen</a>
- <a href="newstuff.html">Was ist neu?</a>
+ <a href="Einführung">Einführung</a>
+ <a href="PrefBar-benutzen">PrefBar benutzen</a>
+ <a href="Was-ist-neu">Was ist neu?</a>
  <span>Button Liste</span>
- <a href="faq.html">PrefBar FAQ</a>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Hilfe/Feedback</a>
+ <a href="PrefBar-FAQ-(DE)">PrefBar FAQ</a>
+ <a href="Credits-(DE)">Credits</a>
+ <a href="Hilfe,-Feedback">Hilfe/Feedback</a>
 </div>
 
 <div id="content">
@@ -74,7 +74,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Obwohl dieser Button nicht so schön aussieht, wie der richtige &quot;Startseite&quot; Button (er hat das Icon nicht, zumindest noch nicht) bringt ein Klick sie genau so schnell zu ihrer Startseite.
@@ -84,7 +84,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Abstandshalter, der auf die rechte Seite des Home-Buttons gehört. Sie können ihn (natürlich) an jede beliebige Stelle auf der Toolbar verschieben.
@@ -96,7 +96,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet Javascript für das ausgewählte Tab ein oder aus.
@@ -106,7 +106,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet die Anzeige von Bildern für das ausgewählte Tab ein oder aus.
@@ -116,7 +116,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet Plugins für das ausgewählte Tab ein oder aus.
@@ -128,7 +128,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet die &quot;Dokumenten erlauben, andere Schriftarten zu verwenden&quot; Eigenschaft ein oder aus. Wenn Sie eine Webseite mit wirklich schrecklichen Schrift-Einstellungen finden, dann stellen Sie dies ab, um die Seite stattdessen mit normalen Schriften angezeigt zu bekommen.
@@ -138,7 +138,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Vielleicht die praktischste Checkbox von allen, diese stellt die von Autor festgelegten Farben ab und zeigt alles mit den Standardfarben an. Nur weil manche schwachsinnigen meinen, dass gelber Text auf einem roten Hintergrund schön aussieht, muss das nicht heißen, dass Sie das so lesen sollen. Von jetzt an müssen Sie nicht mehr.
@@ -148,7 +148,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Wechselt zwischen den Farben, die im Einstellungs-Dialog festgelegt wurden, und den Systemfarben. Nur sinnvoll, wenn die &quot;Colors&quot; Checkbox deaktiviert wird.
@@ -158,7 +158,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet die Grafik-Anzeigeregeln von &quot;Alle Grafiken akzeptieren&quot; (wenn aktiviert) nach &quot;Keine Grafiken laden&quot; (wenn deaktiviert). Sie müssen dies entweder vor dem Laden der Seite einstellen, oder Sie müssen die Seite, nach dem Ändern der Einstellung, neu Laden. (Ich weiß nicht, warum diese Einstellung nicht automatisch funktioniert, wie die &quot;Fonts&quot; und &quot;Farben&quot; Einstellungen. Es ist vielleicht ein Bug, aber ich kenne die Nummer nicht.)
@@ -168,7 +168,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies deaktiviert/aktiviert animierte Bilder. Die Einstellung hat keinen Einfluss auf andere Animationen, wie JavaScript oder Flash. Sie müssen diese Einstellung entweder vor dem Laden einer Seite festlegen, oder die Seite neu laden, wenn die Einstellung verändert wurde.
@@ -178,7 +178,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Aktiviert oder deaktiviert JavaScript. Dies kann manchmal sehr nützlich sein. Beachten Sie, dass diese Einstellung --wie bei allen alle Eigenschaften-- global vorgenommen wird. Deshalb deaktivert das Abstellen von JavaScript in einem Browser-Fenster oder -Tab die JavaScript Unterstützung von Mozilla vollständig.
@@ -188,33 +188,33 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Aktiviert oder deaktiviert Java. Persönlich bevorzuge ich es Java die meiste Zeit deaktiviert zu lassen und nur dann zu aktivieren, wenn ich ein Java Applet bemerke das ich wirklich brauche. So bleibe ich von Java basierter Werbung oder der Wartezeit, beim Laden von Java auf einer Seite, die Java benötigt, erspart.
  </p>
  <p>
-  <b>Hinweis: Ab Firefox 23 ist es möglich das Verhalten von Plugin-Auswahlboxen über die <a href="use.html#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> Einstellung zu beeinflussen.</b>
+  <b>Hinweis: Ab Firefox 23 ist es möglich das Verhalten von Plugin-Auswahlboxen über die <a href="PrefBar-benutzen#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> Einstellung zu beeinflussen.</b>
  </p>
 
  <h2 id="Flash">Flash</h2>
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies ist eine Checkbox, um Flash komplett zu deaktivieren, wenn es nicht gebraucht wird.
  </p>
  <p>
-  <b>Hinweis: Ab Firefox 23 ist es möglich das Verhalten von Plugin-Auswahlboxen über die <a href="use.html#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> Einstellung zu beeinflussen.</b>
+  <b>Hinweis: Ab Firefox 23 ist es möglich das Verhalten von Plugin-Auswahlboxen über die <a href="PrefBar-benutzen#preferences.plugintoggle.mode">extensions.prefbar.plugintoggle.mode</a> Einstellung zu beeinflussen.</b>
  </p>
 
  <h2 id="popups">Popups</h2>
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Deaktiviert/aktiviert die &quot;Unerwünschte PopUp-Fenster blockieren&quot; Eigenschaft. Ich habe gehört, dass es immer noch manche Popups an diesem Blocker vorbeikommen, aber ich kenne keine Details.
@@ -224,7 +224,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Diese Checkbox schaltet die Proxy-Einstellungen zwischen &quot;Direkte Verbindung zum Internet&quot; (wenn deaktiviert) und der letzten Proxy-Einstellung, die eingestellt war, bevor Sie den Haken in der Checkbox entfernt haben (wenn aktiviert).
@@ -234,7 +234,7 @@
  <div class="buttonstats">
   Typ: Menulist<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies ermöglicht es auszuwählen, welcher Typ von Proxy im Moment benötigt wird. Sie müssen die Proxy-Einstellungen, für die Proxies, die Sie benötigen, im Einstellungs-Dialog vornehmen.
@@ -249,7 +249,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet die Cookie-Einstellungen zwischen &quot;Alle Cookies akzeptieren&quot; (wenn aktiviert) und &quot;Keine Cookies akzeptieren&quot; (wenn deaktiviert) um.
@@ -259,7 +259,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Wenn aktiviert, dann wird Mozilla eine Warnung anzeigen, bevor eine Seite die Erlaubnis erhält, ein Cookie zu setzen, oder ein Cookie zu verändern.
@@ -269,7 +269,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Aktiviert oder deaktiviert HTTP Pipelining. Dies ist eine experimentelle Funktion, um die Seitenladegeschwindigkeit zu verbessern, aber wird nicht von allen Servern unterstützt.
@@ -279,7 +279,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies schaltet den Browser-Cache ein oder aus.
@@ -289,7 +289,7 @@
  <div class="buttonstats">
   Typ: Checkbox<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
    Wenn diese Checkbox deaktiviert ist, wird Mozilla keine Referrer-Adressen mehr bei Seitenanfragen senden.
@@ -299,7 +299,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -311,7 +311,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dies leert Mozillas Browser-Cache.
@@ -321,7 +321,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Leert Mozillas Browser History.
@@ -331,7 +331,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Leert die History der URLs, die in die Adressleiste eigegeben wurden.<br/>
@@ -342,7 +342,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Löscht alle gespeicherten Cookies.
@@ -352,7 +352,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Leert die History, die Adressleiste, Festplatten-Cache und Speicher-Cache.
@@ -362,7 +362,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -374,7 +374,7 @@
  <div class="buttonstats">
   Typ: Extlist<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#editresize" style="color:green">JA</a>
+  Anpassbar: <a href="PrefBar-benutzen#editresize" style="color:green">JA</a>
  </div>
  <p>
   Ändert die Größe des Browser-Fensters auf die, in der Liste eingestellte, Auflösung.
@@ -385,7 +385,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -397,7 +397,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Öffnet ein neues Browser Tab. Ich weiß nicht wirklich, wie praktisch das ist, aber jemand wollte es und so habe ich es eingebaut.
@@ -407,7 +407,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -420,7 +420,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dieser Button stellt das zuletzt geschlossene Tab wieder her.
@@ -431,7 +431,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Klicken Sie auf diesen Button, um alle eingebetteten Flash-Objekte, auf der aktuellen Seite, zu entfernen.
@@ -441,7 +441,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -453,7 +453,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Verringert die Schriftgröße.
@@ -463,7 +463,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Vergrößert die Schriftgröße.
@@ -473,7 +473,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -485,7 +485,7 @@
  <div class="buttonstats">
   Typ: Menulist<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#edituseragent" style="color:green">JA</a>
+  Anpassbar: <a href="PrefBar-benutzen#edituseragent" style="color:green">JA</a>
  </div>
  <p>
   Dies erlaubt es, den User Agent String von Mozilla schnell zu ändern, was praktisch ist, wenn man Seiten betrachten will, die alle Browser, außer IE, blockieren. Das funktioniert für alle serverseitigen und einige clientseitige Prüfungen. Der Eintrag &quot;Real UA&quot; repräsentiert den korrekten Wert für das Mozilla-Build das Sie nutzen.
@@ -498,7 +498,7 @@
  <div class="buttonstats">
   Typ: Spacer<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dieses Element zeigt nichts an, aber vergrößert sich so groß, wie möglich, um den ganzen übrigen Platz einzunehmen. Dadurch werden alle Elemente, auf der rechten Seite dieses Elements, an die rechte Seite der Toolbar geschoben.
@@ -510,7 +510,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -520,7 +520,7 @@
  <div class="buttonstats">
   Typ: Link<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Link zur Indexseite dieses Hilfe-Systems.
@@ -530,7 +530,7 @@
  <div class="buttonstats">
   Typ: Link<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Link zu der <i>Was ist neu?</i> Seite dieses Hilfe-Systems.
@@ -542,7 +542,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -552,7 +552,7 @@
  <div class="buttonstats">
   Typ: Link<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Link zur Homepage des PrefBar Projekts.
@@ -562,7 +562,7 @@
  <div class="buttonstats">
   Typ: Link<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Link zu mozilla.org, Homepage des Mozilla Projekts.
@@ -572,7 +572,7 @@
  <div class="buttonstats">
   Typ: Link<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Link zu MozillaZine.org, Sammelplatz für Mozilla-Entwickler und -Benutzer.
@@ -584,7 +584,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -594,7 +594,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Sichtbar<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Dieser Button bringt Sie schnell zu den Prefbar-Einstellungen im Einstellungen-Dialog.
@@ -606,7 +606,7 @@
  <div class="buttonstats">
   Typ: Separator<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Noch ein Abstandshalter.
@@ -616,7 +616,7 @@
  <div class="buttonstats">
   Typ: Button<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#noeditbuttons" style="color:red">NEIN</a>
+  Anpassbar: <a href="PrefBar-benutzen#noeditbuttons" style="color:red">NEIN</a>
  </div>
  <p>
   Ein Button, der die PrefBar Symbolleiste ausblendet. Macht das gleiche, wie wenn F8 gedrückt wird.
@@ -626,7 +626,7 @@
  <div class="buttonstats">
   Typ: Menulist<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#editproxylist" style="color:green">JA</a>
+  Anpassbar: <a href="PrefBar-benutzen#editproxylist" style="color:green">JA</a>
  </div>
  <p>
   Eine Liste, in die benötigte Proxies mit den zugehörigen Ports eingetragen werden können. Dies macht es einfach, zwischen den Proxies zu wechseln.
@@ -636,7 +636,7 @@
  <div class="buttonstats">
   Typ: Extlist<br/>
   Standard Status: Versteckt<br/>
-  Anpassbar: <a href="use.html#editlanglist" style="color:green">JA</a>
+  Anpassbar: <a href="PrefBar-benutzen#editlanglist" style="color:green">JA</a>
  </div>
  <p>
   Ermöglicht das Umschalten der Sprachkennung, die an die Webserver übermittelt wird. Der Eintrag &quot;Standard&quot; setzt die Einstellung zurück auf den Wert, den der Autor Ihres Firefox/SeaMonkey Sprachpakets für Ihre Sprachumgebung vorgesehen hat.
@@ -645,7 +645,7 @@
  <hr/>
  <br/>
 
- Das sollten alle sein. Wenn Sie Fehler finden <a href="feedback.html">lassen Sie es mich wissen</a>.
+ Das sollten alle sein. Wenn Sie Fehler finden <a href="Hilfe,-Feedback">lassen Sie es mich wissen</a>.
 
 </div>
 

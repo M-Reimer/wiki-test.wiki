@@ -8,12 +8,12 @@
 
 <div id="buttons">
  <span>Einführung</span>
- <a href="use.html">PrefBar benutzen</a>
- <a href="newstuff.html">Was ist neu?</a>
- <a href="buttons.html">Button Liste</a>
- <a href="faq.html">PrefBar FAQ</a>
- <a href="credits.html">Credits</a>
- <a href="feedback.html">Hilfe/Feedback</a>
+ <a href="PrefBar-benutzen">PrefBar benutzen</a>
+ <a href="Was-ist-neu">Was ist neu?</a>
+ <a href="Button-Liste">Button Liste</a>
+ <a href="PrefBar-FAQ-(DE)">PrefBar FAQ</a>
+ <a href="Credits-(DE)">Credits</a>
+ <a href="Hilfe,-Feedback">Hilfe/Feedback</a>
 </div>
 
 <div id="content">
